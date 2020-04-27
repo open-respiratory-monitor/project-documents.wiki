@@ -15,5 +15,5 @@ We use commercial spirometer mouthpieces rather than designing a custom flow tra
 We use the Pi to drive audible and visual alarms at the bedside, and are developing output communication signals which can be relayed to external monitoring systems such as the [Open Ventilator Remote Monitoring](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki) system which would allow the system to be monitored remotely and reduce practitioner exposure to infected patients where possible.
 
 ## Hardware and System Diagram
-[System Overview Diagram](https://github.com/open-respiratory-monitor/project-documents/blob/master/Vent%20Monitor%20Overview%20Rev5.pdf)
-[[hhttps://github.com/open-respiratory-monitor/project-documents/blob/master/system_overview/Vent%20Monitor%20Overview%20Rev5.png]]
+[System Overview Diagram](https://github.com/open-respiratory-monitor/project-documents/blob/master/system_overview/Vent%20Monitor%20Overview%20Rev5.pdf)
+[[https://github.com/open-respiratory-monitor/project-documents/blob/master/system_overview/Vent%20Monitor%20Overview%20Rev5.png]]
