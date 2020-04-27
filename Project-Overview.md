@@ -1,4 +1,3 @@
-# Project Overview
 The goal of this project is to develop an open source respiratory monitor in support of novel solutions for ventilating patients in response to the Covid-19 crisis. We are working to support the Mass General Brigham [(MGB) Center for COVID Innovation](https://covidinnovation.partners.org/devices-ventilators/). Our goal is to help rapidly develop new technology to support the medical teams at the Boston-area hospitals, and provide open-source designs that can be replicated and adapted across the US and the world.
 
 # Background
