@@ -16,4 +16,4 @@ We use the Pi to drive audible and visual alarms at the bedside, and are develop
 
 ## Hardware and System Diagram
 [System Overview Diagram](https://github.com/open-respiratory-monitor/project-documents/blob/master/Vent%20Monitor%20Overview%20Rev5.pdf)
-[[https://github.com/open-respiratory-monitor/project-documents/blob/master/Vent%20Monitor%20Overview%20Rev5.png]]
+[[hhttps://github.com/open-respiratory-monitor/project-documents/blob/master/system_overview/Vent%20Monitor%20Overview%20Rev5.png]]
